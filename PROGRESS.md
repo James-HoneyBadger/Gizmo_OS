@@ -1518,3 +1518,14 @@ reports shell busy (launch refused); Pico firmware not yet flashed.
 Physical three-node Life generation 1 passed after Pico/OS flash and
 Gizmo shell readiness: 0004080e00000000 -> 00000a0c04000000, exact
 match, 35.243 seconds including orchestration. No speedup claim.
+
+## 2026-12-29 — Headless 6502 IDE
+
+Added a dedicated VS Code workspace under `ide/` for native 65C02 assembly,
+using the existing SDK and paired Link3 client. Offline build and explicit
+RAM execution are separate tasks; no firmware or release operations.
+The 73-byte starter built on macOS with SHA-256 matching the previously
+executed physical starter. Host smoke, native host, package, hardware-identity
+mock and link tests passed; missing/public targets are refused before network
+access. The repository integration was qualified offline only. No new
+physical connection, flash or storage changes were made.
