@@ -16,6 +16,10 @@ Experimental source preview. Some features have been exercised on physical hardw
 
 [Hardware](docs/HARDWARE.md) | [Firmware](firmware/README.md) | [Applications](docs/APPLICATIONS.md) | [Development progress](PROGRESS.md)
 
+## Development
+
+- [Gizmo 6502 IDE](ide/README.md): dedicated VS Code assembly workspace with native builds and explicit authenticated RAM deployment to a paired Gizmo.
+
 ## Companion projects
 
 - [HB LDX](projects/HB_LDX/README.md): independent 65C02 microcomputer firmware and emulator compatible with the documented 6502 Anniversary Badge hardware. A separate hardware target sharing the Gizmo/OS application ecosystem; does not change RP6502 firmware or deployment.

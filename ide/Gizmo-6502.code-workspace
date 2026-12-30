@@ -1,0 +1,19 @@
+{
+  "folders": [
+    {
+      "name": "Gizmo 6502",
+      "path": "."
+    }
+  ],
+  "settings": {
+    "editor.tabSize": 4,
+    "editor.insertSpaces": true,
+    "editor.rulers": [
+      80
+    ],
+    "files.trimTrailingWhitespace": true,
+    "files.insertFinalNewline": true,
+    "terminal.integrated.cwd": "${workspaceFolder}",
+    "cmake.configureOnOpen": false
+  }
+}

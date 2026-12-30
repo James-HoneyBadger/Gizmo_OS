@@ -1,0 +1,13 @@
+#!/bin/sh
+set -eu
+HERE="$(CDPATH='' cd -- "$(dirname -- "$0")" && pwd)"
+PY="${GIZMO_PYTHON:-python3}"
+case "${1:-}" in
+  build|run)
+    if [ "${GIZMO_HBU_LAUNCHER:-0}" = 1 ]; then
+        "$HOME/.local/bin/hb-dev-job" Gizmo-6502-IDE --check
+        exec "$HOME/.local/bin/hb-dev-job" Gizmo-6502-IDE "$PY" -B "$HERE/tools/dev.py" "$@"
+    fi
+    ;;
+esac
+exec "$PY" -B "$HERE/tools/dev.py" "$@"

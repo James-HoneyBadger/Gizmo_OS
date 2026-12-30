@@ -211,3 +211,14 @@ buffer dominates BSS.
   `gizmo_ria_coproc2`
   `b8b58abd6e617336b61f2d59993c550ec6f94e6ad5a52bd5403aa296658bc071`.
 - Owner gate unchanged: no flash, reset, device access, tags or releases.
+
+## 2026-12-29 — Headless 6502 IDE
+
+Added a dedicated VS Code workspace under `ide/` for native 65C02 assembly,
+using the existing SDK and paired Link3 client. Offline build and explicit
+RAM execution are separate tasks; no firmware or release operations.
+The 73-byte starter built on macOS with SHA-256 matching the previously
+executed physical starter. Host smoke, native host, package, hardware-identity
+mock and link tests passed; missing/public targets are refused before network
+access. The repository integration was qualified offline only. No new
+physical connection, flash or storage changes were made.
